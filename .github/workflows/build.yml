@@ -1,0 +1,27 @@
+name: Build SwitchAnimSpeed NRO
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container:
+      image: devkitpro/devkita64:latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build SwitchAnimSpeed.nro
+        run: |
+          make clean
+          make -j$(nproc)
+
+      - name: Upload NRO Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: SwitchAnimSpeed-nro
+          path: SwitchAnimSpeed.nro

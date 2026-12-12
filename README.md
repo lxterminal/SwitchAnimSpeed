@@ -1,3 +1,4 @@
+# 注意：此插件存在严重缺陷，于HOS17.0.1系统加载后会开机报错！请勿加载！
 # SwitchAnimSpeed（NS 相册动画倍速切换小程序）
 
 这是一个基于 `libnx` 开发的 Nintendo Switch 自制软件（`.nro`），可以直接在主机相册里实时调节当前生效主题（`ResidentMenu.szs`）的 HOS 主菜单动画速率，并提供一键热重启（`Reboot to Payload`）免注入生效。
